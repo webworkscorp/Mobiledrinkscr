@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { BUSINESS } from '../constants';
+import { BUSINESS } from '../constants.ts';
 
 const Hero: React.FC = () => {
   const handleScrollTo = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {

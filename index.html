@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
   <head>
@@ -23,7 +24,6 @@
         font-family: 'Playfair Display', serif;
       }
       
-      /* Asegurar que las secciones respeten el navbar fijo */
       section {
         scroll-margin-top: 80px;
       }
@@ -44,7 +44,6 @@
         background: var(--gold);
         color: white;
       }
-      /* Custom scrollbar */
       ::-webkit-scrollbar {
         width: 6px;
       }
@@ -59,7 +58,6 @@
         background: var(--gold);
       }
 
-      /* Animación de rodado Premium y Profesional */
       .roll-in-active {
         animation: professional-roll 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
       }
@@ -80,7 +78,6 @@
         }
       }
 
-      /* Prevenir saltos visuales en navegación */
       html {
         scroll-behavior: smooth;
       }
@@ -88,9 +85,10 @@
   <script type="importmap">
 {
   "imports": {
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
     "react": "https://esm.sh/react@^19.2.3",
     "react/": "https://esm.sh/react@^19.2.3/",
+    "react-dom": "https://esm.sh/react-dom@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
     "@google/genai": "https://esm.sh/@google/genai@^1.35.0"
   }
 }
@@ -98,5 +96,7 @@
 </head>
   <body class="bg-[#000d1a]">
     <div id="root"></div>
+    <!-- Carga explícita del módulo principal para Vercel -->
+    <script type="module" src="index.tsx"></script>
   </body>
 </html>

@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { BUSINESS } from '../constants';
+import { BUSINESS } from '../constants.ts';
 
 const Contact: React.FC = () => {
   return (
@@ -69,7 +69,7 @@ const Contact: React.FC = () => {
           </div>
         </div>
 
-        {/* Logo Centrado solicitado - Redimensionado a mayor tamaño */}
+        {/* Logo Centrado */}
         <div className="flex justify-center mb-16">
           <img 
             src="https://i.imgur.com/GKJwxc5.png" 
