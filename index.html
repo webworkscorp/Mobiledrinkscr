@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobile Drinks CR | Exclusive Bartending Experience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --gold: #C5A021;
+        --navy: #002147;
+        --dark: #000d1a;
+        --soft-gold: rgba(197, 160, 33, 0.1);
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--dark);
+        color: #E5E5E5;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, h4, .font-serif {
+        font-family: 'Playfair Display', serif;
+      }
+      
+      /* Asegurar que las secciones respeten el navbar fijo */
+      section {
+        scroll-margin-top: 80px;
+      }
+
+      .gold-gradient {
+        background: linear-gradient(135deg, #C5A021 0%, #D4B483 50%, #8A6D15 100%);
+      }
+      .navy-gradient {
+        background: linear-gradient(135deg, #002147 0%, #003366 100%);
+      }
+      .text-gold {
+        color: #C5A021;
+      }
+      .border-gold-soft {
+        border-color: rgba(197, 160, 33, 0.2);
+      }
+      ::selection {
+        background: var(--gold);
+        color: white;
+      }
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #000d1a;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #1a2a3a;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--gold);
+      }
+
+      /* Animación de rodado Premium y Profesional */
+      .roll-in-active {
+        animation: professional-roll 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      @keyframes professional-roll {
+        0% {
+          transform: translateX(-120%) rotate(-270deg);
+          opacity: 0;
+          filter: blur(10px);
+        }
+        30% {
+          opacity: 0.5;
+        }
+        100% {
+          transform: translateX(0) rotate(0deg);
+          opacity: 1;
+          filter: blur(0);
+        }
+      }
+
+      /* Prevenir saltos visuales en navegación */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-[#000d1a]">
+    <div id="root"></div>
+  </body>
+</html>
